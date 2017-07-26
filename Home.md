@@ -17,6 +17,7 @@ Run OCR
 docker run \
   -it \
   --rm \
+  -e "FLASK_APP=server.py"
   --name platypus-ocr-source \
   -p 3002:3002 \
   cos301-brute-force/platypus-ocr:source-latest

@@ -1,0 +1,23 @@
+Welcome to the Platypus-OCR wiki!
+
+
+## Docker
+
+**Environment: `source/default`**
+
+Build
+
+```shell
+docker build -t cos301-brute-force/platypus-ocr:source-latest .
+```
+
+Run OCR
+
+```shell
+docker run \
+  -it \
+  --rm \
+  --name platypus-ocr-source \
+  -p 3002:3002 \
+  cos301-brute-force/platypus-ocr:source-latest
+```

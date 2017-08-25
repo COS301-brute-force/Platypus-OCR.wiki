@@ -1,24 +1,16 @@
-Welcome to the Platypus-OCR wiki!
+# Platypus-OCR User Manual
 
+* Mia Gerber  
+* Matthew Perry  
+* Wanrick Willemse  
+* Duart Breedt  
+* Linda Potgieter  
 
-## Docker
-
-**Environment: `source/default`**
-
-Build
-
-```shell
-docker build -t cos301-brute-force/platypus-ocr:source-latest .
-```
-
-Run OCR
-
-```shell
-docker run \
-  -it \
-  --rm \
-  -e "FLASK_APP=server.py" \
-  --name platypus-ocr-source \
-  -p 3001:5000 \
-  cos301-brute-force/platypus-ocr:source-latest
-```
+### User Manual Sections  
+1. [[System Overview|System Overview]]  
+1. [[System Configuration|System Configuration]]
+1. [[Installation|Installation]]
+1. [[JSON Object Format|JSON Object Format]]
+1. [[Getting Started|Getting Started]]
+1. [[Using the System|Using the System]]
+1. [[Troubleshooting|Troubleshooting]]

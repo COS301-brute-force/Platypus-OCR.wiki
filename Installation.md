@@ -10,6 +10,18 @@ Build
 docker build -t cos301-brute-force/platypus-ocr:source-latest .
 ```
 
+Run OCR
+
+```shell
+docker run \
+  -it \
+  --rm \
+  -e "FLASK_APP=server.py" \
+  --name platypus-ocr-source \
+  -p 3001:5000 \
+  cos301-brute-force/platypus-ocr:source-latest
+```
+
 Alternatively, the required software can be installed individually as follows: 
 
 ## Python

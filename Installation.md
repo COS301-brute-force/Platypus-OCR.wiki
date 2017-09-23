@@ -1,5 +1,5 @@
 # Software Details
-Software requirements include Python 2.7 and additional Python modules PIL and OS as well as OpenCV, Flask, Tesseract and its Python wrapper pytesseract. This page includes details for using our docker image for software installation as well as installing all software individually.  
+Software requirements include Python 2.7 and additional Python modules PIL and OS as well as OpenCV, Flask, Tesseract and its Python wrapper pytesseract. This page includes details for using our docker image for software installation as well as installing all software individually.
 
 ##  Docker 
 A Docker image can be used to support all the software required to run the module. Docker software details can be found at https://www.docker.com/ under the Get Docker tab at the top of the page. There are installation details for various Operating Systems. Details of the docker image are as follows: 

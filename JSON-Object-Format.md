@@ -16,12 +16,23 @@ If there was sensible text recognised from the image, the object will look like 
 	`}`
 `}`
 
-If there was garbage text/no text recognised from the image, the object will look like this:
+If there was no text recognised from the image, the object will look like this:
 `{`
 	`"type":"failure",`
 	`"errors": {`
 		`"id": "xxx",`
 		`"code": "ERR1",`
 		`"title": "semantic description"`
+	`}`
+`}`
+
+If there was garbage text recognised from the image, the object will have the following format:
+
+`{`
+	`"type":"failure",`
+         `"errors":{`
+                `"id":"xx",`
+                `"code":"GARBAGE",`
+                `"title":"Garbage text recognised from the image"`
 	`}`
 `}`

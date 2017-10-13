@@ -1,0 +1,3 @@
+# Configuration of the OCR module
+
+The OCR module consists of a docker container hosted on a server. The container is a Python docker image and has all the software needed such as Tesseract and OpenCV installed. There is communication between the OCR docker container and the API docker via POST requests. The container does not communicate with any other modules except the API to ensure low coupling.  

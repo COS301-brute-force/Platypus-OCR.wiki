@@ -1,3 +1,3 @@
-#Optical Character Recognition
+# Optical Character Recognition
 
 The OCR module of this application is responsible for the recognition of character and numerics of a restaurant receipt. The OCR and API communicate using POST requests. The bill image is received from the API and once processed a JSON string is returned to the API which can send it to the mobile application for display. The module uses Tesseract along with its Python companion Pytesseract to extract character information. OpenCV software is used to enhance the bill image to ensure the best quality character recognition is achieved.  

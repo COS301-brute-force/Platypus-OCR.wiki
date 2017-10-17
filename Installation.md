@@ -19,7 +19,7 @@ docker run \
   -e "FLASK_APP=server.py" \
   --name platypus-ocr-source \
   -v $(pwd):/usr/src/app \
-  -p 3001:5000 \
+  -p 5000:5000 \
   cos301-brute-force/platypus-ocr:source-latest
 ```
 
